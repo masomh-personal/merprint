@@ -1,0 +1,6 @@
+flowchart TD
+  Start([CLI Input]):::user --> Parse[Extract Flows]:::service
+  Parse --> Theme{Has Diamonds?}
+  Theme -- Yes --> Style[Auto-style Decision]:::success
+  Theme -- No --> Capture[2x PNG Capture]:::store
+  Style --> Capture
